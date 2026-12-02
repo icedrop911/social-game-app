@@ -23,13 +23,13 @@ For a production build: `npm run build`.
 
 The app is an MVP with production database hardening in progress. Supabase migrations in `supabase/migrations` cover private privileged RPCs, invoker wrappers, pinned search paths, RLS policy performance, and transactional server-side rate limits for game and community write actions.
 
-The production database has the corresponding migrations applied. Rate limits currently use authenticated account IDs for community actions and browser-supplied client IDs for guest game actions. Because guest client IDs can be changed or spoofed, trusted IP-aware throttling at an API/edge boundary is still required before a broad public launch.
+The production database has the corresponding migrations applied. Community writes have account-based limits. Game RPC calls in the current security branch are routed through the deployed `game-gateway` Edge Function, which adds hashed-IP limits before invoking the database RPCs; browser-supplied client IDs remain an additional per-client control, not the network identity. Direct anonymous RPC grants are retained for compatibility until the gateway build is verified and promoted, so do not treat the gateway as an enforcement boundary for old app versions.
 
 Before public launch:
 - Enable Supabase leaked-password protection in Authentication password settings.
 - Decide whether the self-declared date-of-birth gate is sufficient for the intended audience; it is not independent age verification. A stronger age-assurance provider requires a separate integration.
 - Complete two-device/two-account end-to-end tests for room creation, joining, voting, host controls, reconnects, profiles, friend requests, messaging, blocking, and reporting.
-- Implement and test a secure moderation review workflow with an admin role assigned through trusted app metadata, not user-editable profile metadata.
+- The admin-only moderation queue and report review fields are implemented. To activate the queue for an operator, set that user's Supabase Auth app metadata to `{ "role": "admin" }` in the Dashboard; never use editable user metadata for this role.
 - Review privacy disclosures, retention, accessibility, and incident-response procedures.
 
 A successful build or ready preview deployment does not mean gameplay and community flows have passed end-to-end tests.
