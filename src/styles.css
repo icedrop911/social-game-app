@@ -257,3 +257,6 @@ h1 em,h2 em,.gc-community-head h2 em{font-family:'Outfit',sans-serif;font-style:
 /* Interactive game invitations in Community messages */
 .gc-game-invite{display:grid;gap:7px;min-width:220px;padding:12px;border:1px solid #b9a4e8;border-radius:13px;background:linear-gradient(135deg,#f7f2ff,#fff);color:#35264c}.gc-game-invite>strong{font-size:13px}.gc-game-invite>span{font-size:14px;font-weight:650}.gc-game-invite>small{font-size:11px;color:#76688a}.gc-game-invite-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}.gc-game-invite-actions button{font-size:12px;padding:8px 12px}.gc-game-invite-actions .primary{border:0;border-radius:9px;background:#7654c5;color:#fff;cursor:pointer}.gc-game-invite-actions .gc-small-btn{border:1px solid #e0d8eb;border-radius:9px;cursor:pointer}
 :root[data-gc-theme='dark'] .gc-game-invite{background:linear-gradient(135deg,#342849,#282035);border-color:#765da4;color:#f5efff}:root[data-gc-theme='dark'] .gc-game-invite>small{color:#c2b5d5}
+
+
+.gc-moderation-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
