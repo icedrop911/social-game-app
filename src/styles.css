@@ -410,3 +410,13 @@ body{min-height:100vh;perspective:1800px;background-attachment:fixed}
 .gc-auth-tabs button.active{background:var(--surface,#fff);color:var(--ink,#282038);box-shadow:0 3px 12px #30204b12}
 .gc-auth-note{margin:18px 0 0;line-height:1.7}
 @media(max-width:560px){.gc-auth-panel{margin:18px auto;padding:21px;border-radius:18px}}
+
+
+/* Friend discovery and connection requests */
+.gc-friend-search{padding:18px;margin:18px 0 24px;border:1px solid var(--line,rgba(255,255,255,.12));border-radius:18px;background:var(--panel-soft,rgba(255,255,255,.035))}
+.gc-friend-search>h4{display:flex;align-items:center;gap:9px;margin:0 0 13px}
+.gc-friend-search-form{display:flex;gap:10px;align-items:stretch}
+.gc-friend-search-form input{flex:1;min-width:0}
+.gc-friend-search-form button{display:inline-flex;align-items:center;justify-content:center;gap:7px;white-space:nowrap}
+.gc-friend-search .gc-person{margin-top:12px}
+@media(max-width:560px){.gc-friend-search{padding:14px}.gc-friend-search-form{flex-direction:column}.gc-friend-search-form button{width:100%}}
