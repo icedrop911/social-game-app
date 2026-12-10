@@ -14,7 +14,7 @@ create or replace function public.set_game_player_profile(
 ) returns boolean
 language plpgsql
 security definer
-set search_path = public
+set search_path = ''
 as $$
 declare room_uuid uuid;
 begin
@@ -64,7 +64,7 @@ create or replace function public.get_room_snapshot(
 ) returns jsonb
 language plpgsql
 security definer
-set search_path = public
+set search_path = ''
 as $$
 declare r public.rooms;
 begin
