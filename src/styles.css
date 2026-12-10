@@ -345,3 +345,31 @@ body{min-height:100vh;perspective:1800px;background-attachment:fixed}
 @media(max-width:850px){.gc-3d-scene-home{right:-8%;width:58%;opacity:.82}}
 @media(max-width:560px){.gc-3d-scene-home{position:relative;right:auto;top:auto;width:100%;height:220px;margin:22px 0 0;opacity:1}.gc-3d-scene-game{height:165px;margin-bottom:14px}}
 @media(prefers-reduced-motion:reduce){.gc-3d-scene{scroll-behavior:auto}}
+
+
+/* Cinematic family-and-friends direction: authentic photography, not generated media. */
+.gc-cinematic-intro{background:radial-gradient(ellipse at 50% 35%,#44305d 0%,#21192d 52%,#101018 100%)}
+.gc-cinema-content{width:min(100%,980px);padding:clamp(24px,4vw,54px) 18px}
+.gc-cinema-photo-strip{display:grid;grid-template-columns:1fr 1.22fr 1fr;gap:12px;width:min(100%,680px);height:clamp(112px,18vw,190px);margin:22px auto 18px;perspective:900px}
+.gc-cinema-photo-strip figure{position:relative;overflow:hidden;margin:0;border:1px solid #ffffff50;border-radius:15px;box-shadow:0 18px 35px #0006;transform:rotateY(5deg) rotateZ(-2deg)}
+.gc-cinema-photo-strip figure:nth-child(2){transform:translateY(-9px) scale(1.04);z-index:1}
+.gc-cinema-photo-strip figure:nth-child(3){transform:rotateY(-5deg) rotateZ(2deg)}
+.gc-cinema-photo-strip img,.gc-moment img{display:block;width:100%;height:100%;object-fit:cover;filter:saturate(.94) contrast(1.04)}
+.gc-cinema-photo-strip figure:after,.gc-moment:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 48%,#090711b8);pointer-events:none}
+.gc-cinema-photo-strip figcaption,.gc-moment figcaption{position:absolute;z-index:1;left:13px;bottom:12px;color:#fff;font:800 9px 'DM Mono',monospace;letter-spacing:.15em}
+.gc-cinema-title{font-size:clamp(50px,9vw,104px);line-height:.84;letter-spacing:-.085em;text-shadow:0 18px 60px #0009}
+.gc-cinema-line{font-size:clamp(15px,2vw,21px)}
+.gc-cinema-progress{margin-top:20px}
+.gc-real-moments{position:relative;display:grid;grid-template-columns:minmax(220px,.78fr) minmax(0,1.4fr);gap:clamp(22px,4vw,58px);align-items:center;margin:clamp(48px,7vw,100px) 0;padding:clamp(22px,4vw,52px);border:1px solid #e9e2f1;border-radius:28px;background:linear-gradient(135deg,#fff 0%,#f7f2ff 58%,#fff8f2 100%);box-shadow:0 25px 65px #34234d12}
+.gc-real-moments-copy h2{margin:12px 0;font:800 clamp(30px,4vw,54px)/1 Outfit,sans-serif;letter-spacing:-.065em;color:#282038}
+.gc-real-moments-copy h2 em{font-style:normal;color:#8460d6}
+.gc-real-moments-copy p{max-width:360px;color:#716a7d;font-size:14px;line-height:1.8}
+.gc-real-moments-grid{display:grid;grid-template-columns:1.12fr 1fr;grid-template-rows:1fr 1fr;gap:12px;min-height:340px}
+.gc-moment{position:relative;overflow:hidden;min-height:150px;margin:0;border-radius:17px;background:#ddd;box-shadow:0 12px 28px #2b1b441f}
+.gc-moment-tall{grid-row:span 2}
+.gc-moment img{transition:transform .65s cubic-bezier(.2,.8,.2,1)}
+.gc-moment:hover img{transform:scale(1.055)}
+.gc-photo-credit{grid-column:2;margin:-4px 0 0;color:#8d8499;font-size:10px;letter-spacing:.025em}
+@media(max-width:760px){.gc-real-moments{grid-template-columns:1fr;margin:46px 0;padding:22px}.gc-real-moments-copy p{max-width:unset}.gc-real-moments-grid{min-height:290px}.gc-photo-credit{grid-column:1}.gc-cinema-photo-strip{height:clamp(104px,27vw,155px);gap:7px}.gc-cinema-photo-strip figure{border-radius:10px}.gc-cinema-photo-strip figcaption{left:8px;bottom:8px;font-size:7px}}
+@media(max-width:420px){.gc-real-moments-grid{gap:8px;min-height:245px}.gc-moment{min-height:115px}.gc-real-moments{padding:17px}.gc-cinema-photo-strip{margin:18px auto 12px}}
+@media(prefers-reduced-motion:reduce){.gc-moment img{transition:none}}
