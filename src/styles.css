@@ -333,14 +333,14 @@ body{min-height:100vh;perspective:1800px;background-attachment:fixed}
 @media(prefers-reduced-motion:reduce){.game-card,.game-card:before,.primary,.answer,.gc-guest-cinema-cta{transition:none!important}.game-card:hover,.answer:hover,.primary:hover{transform:none}}
 
 /* Real-time WebGL 3D scene surfaces */
-.gc-3d-scene{position:relative;isolation:isolate;overflow:hidden;min-height:330px;border-radius:18px;background:radial-gradient(ellipse at 50% 42%,#35304c 0%,#171723 52%,#0c1019 100%);box-shadow:0 28px 70px #16132230;perspective:1100px}
-.gc-3d-scene canvas{display:block;width:100%;height:100%;min-height:inherit;touch-action:pan-y}
-.gc-3d-scene:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(120deg,#ffffff12,transparent 35%,#b5a0ff0b 75%,transparent)}
+.gc-3d-scene{position:relative;isolation:isolate;overflow:hidden;min-height:330px;border-radius:18px;background:#211b35;box-shadow:0 28px 70px #16132230}
+.gc-3d-scene-photo{display:block;width:100%;height:100%;min-height:inherit;object-fit:cover;object-position:center 48%;transform:scale(1.01)}
+.gc-3d-scene-shade{position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,#09071308 18%,#09071325 52%,#090713b8 100%),linear-gradient(90deg,#17132118,transparent 60%)}
 .gc-3d-scene-label{position:absolute;left:18px;bottom:15px;color:#ffffffa8;font:9px 'DM Mono',monospace;letter-spacing:1.7px;pointer-events:none}
 .gc-3d-scene-home{position:absolute;right:0;top:54px;width:min(46%,510px);height:340px;min-height:0}
-.gc-3d-scene-home canvas{min-height:0}
+.gc-3d-scene-home .gc-3d-scene-photo{min-height:0}
 .gc-3d-scene-game{height:220px;min-height:0;margin:0 0 18px;border-radius:15px}
-.gc-3d-scene-game canvas{min-height:0}
+.gc-3d-scene-game .gc-3d-scene-photo{min-height:0}
 @media(min-width:1500px){.app{max-width:1680px}.hero{min-height:570px}.gc-3d-scene-home{width:48%;height:410px}.gc-3d-scene-game{height:300px}.game-grid{gap:18px}.game-card{min-height:250px;padding:25px}}
 @media(max-width:850px){.gc-3d-scene-home{right:-8%;width:58%;opacity:.82}}
 @media(max-width:560px){.gc-3d-scene-home{position:relative;right:auto;top:auto;width:100%;height:220px;margin:22px 0 0;opacity:1}.gc-3d-scene-game{height:165px;margin-bottom:14px}}
