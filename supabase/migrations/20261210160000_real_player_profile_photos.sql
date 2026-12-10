@@ -23,7 +23,7 @@ begin
   if coalesce(p_avatar,'') <> ''
      and p_avatar not in ('🌟','🎮','🦊','🐼','🐯','🦁','🐸','🐻','🦄','🌈','⚡','🎧')
      and not (
-       length(p_avatar) <= 350000
+       length(p_avatar) <= 180000
        and p_avatar ~ '^data:image/jpeg;base64,[A-Za-z0-9+/]+={0,2}$'
      ) then
     raise exception 'Upload a valid profile photo';
