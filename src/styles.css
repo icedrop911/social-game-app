@@ -390,3 +390,6 @@ body{min-height:100vh;perspective:1800px;background-attachment:fixed}
 @media(max-width:850px){.gc-home-photo{right:0;width:47%;height:300px;top:85px;opacity:.98}}
 @media(max-width:560px){.gc-home-photo{position:relative;right:auto;top:auto;width:100%;height:clamp(245px,72vw,340px);margin:28px 0 0;border-radius:19px}.gc-home-photo-caption strong{font-size:36px}}
 @media(prefers-reduced-motion:reduce){.gc-home-photo img{transition:none}}
+
+/* Player identity cards for game rooms */
+.gc-player-avatar-picker{display:flex;flex-wrap:wrap;gap:9px;margin:8px 0 16px}.gc-player-avatar-choice{width:44px;height:44px;border:1px solid var(--line,#e7e1ee);border-radius:14px;background:var(--surface,#fff);font-size:23px;cursor:pointer}.gc-player-avatar-choice.selected{border:2px solid #8062eb;box-shadow:0 0 0 3px #8062eb22}.gc-player-location{display:block;margin-top:3px;color:var(--muted,#82798e);font-size:11px;font-weight:500}.gc-playing-players{display:flex;gap:10px;overflow-x:auto;padding:8px 2px 14px;margin:0 auto 10px;max-width:900px}.gc-playing-player{display:flex;align-items:center;gap:7px;flex:0 0 auto;padding:6px 10px 6px 6px;border:1px solid var(--line,#e7e1ee);border-radius:999px;background:var(--surface,#fff);font-size:12px;font-weight:650}.gc-playing-player .player-avatar{width:30px;height:30px;min-width:30px;font-size:17px}
