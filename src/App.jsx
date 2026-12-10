@@ -3,7 +3,7 @@ import ImmersiveScene from './ImmersiveScene.jsx';
 import {getTruthDarePrompt,getTruthDareCount} from './truthOrDare';
 import Community from './Community.jsx';
 import {hasBackend,supabase,getClientId,randomRoomCode} from './supabase';
-import {ArrowLeft,ArrowRight,Check,Copy,Heart,HeartHandshake,Play,Plus,Shield,Users,Volume2,Wifi,Moon,Sun,Sparkles,MessageCircle,UserRound,Shuffle,Infinity as InfinityIcon} from 'lucide-react';
+import {ArrowLeft,ArrowRight,Check,Copy,Heart,HeartHandshake,Play,Plus,Shield,Users,Volume2,Wifi,Moon,Sun,Sparkles,MessageCircle,UserRound,Shuffle,Infinity as InfinityIcon,Camera} from 'lucide-react';
 const modes=[{id:'wyr',title:'Would You Rather',desc:'Two impossible choices. One honest answer.',tag:'EASY START',count:'20 question pairs',symbol:'shuffle'},{id:'truth',title:'Truth or Dare',desc:'A little bold. Always your choice.',tag:'CLASSIC',count:'20 question pairs',symbol:'sparkles'},{id:'most',title:'Most Likely To',desc:'Point at the person who fits best.',tag:'GROUP FAVOURITE',count:'20 question pairs',symbol:'users'},{id:'never',title:'Never Have I Ever',desc:'Find out what you have in common.',tag:'STORIES',count:'20 question pairs',symbol:'infinity'}];
 const dbGameId={wyr:'would',truth:'truth',most:'likely',never:'never'};
 function GameSymbol({symbol,size=23}){const props={size,strokeWidth:1.8};if(symbol==='sparkles')return <Sparkles {...props}/>;if(symbol==='shuffle')return <Shuffle {...props}/>;if(symbol==='users')return <Users {...props}/>;return <InfinityIcon {...props}/>}
