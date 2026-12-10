@@ -333,9 +333,9 @@ body{min-height:100vh;perspective:1800px;background-attachment:fixed}
 @media(prefers-reduced-motion:reduce){.game-card,.game-card:before,.primary,.answer,.gc-guest-cinema-cta{transition:none!important}.game-card:hover,.answer:hover,.primary:hover{transform:none}}
 
 /* Real-time WebGL 3D scene surfaces */
-.gc-3d-scene{position:relative;isolation:isolate;overflow:hidden;min-height:330px;border-radius:18px;background:radial-gradient(ellipse at 50% 42%,#35304c 0%,#171723 52%,#0c1019 100%);box-shadow:0 28px 70px #16132230;perspective:1100px}
+.gc-3d-scene{position:relative;isolation:isolate;overflow:hidden;min-height:330px;border-radius:18px;background:radial-gradient(ellipse at 50% 34%,#795044 0%,#342333 43%,#17131f 100%);box-shadow:0 28px 70px #16132230;perspective:1100px}
 .gc-3d-scene canvas{display:block;width:100%;height:100%;min-height:inherit;touch-action:pan-y}
-.gc-3d-scene:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(120deg,#ffffff12,transparent 35%,#b5a0ff0b 75%,transparent)}
+.gc-3d-scene:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(120deg,#ffe1b91c,transparent 35%,#f4b5a80d 75%,transparent)}
 .gc-3d-scene-label{position:absolute;left:18px;bottom:15px;color:#ffffffa8;font:9px 'DM Mono',monospace;letter-spacing:1.7px;pointer-events:none}
 .gc-3d-scene-home{position:absolute;right:0;top:54px;width:min(46%,510px);height:340px;min-height:0}
 .gc-3d-scene-home canvas{min-height:0}
