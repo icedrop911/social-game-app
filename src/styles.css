@@ -92,7 +92,7 @@ h1 em{color:#754fe1}
 
 
 /* Community-first navigation and a more considered editorial type system */
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap');
+/* Fonts are loaded once at the top of this stylesheet. */
 :root{font-family:'DM Sans',sans-serif}
 h1,h2,h3,h4,.wordmark,.game-card h3,.mode-option strong,.prompt-card h2,.gc-panel-title h3{font-family:'Outfit',sans-serif}
 h1,h2,h3{font-weight:600;letter-spacing:-.035em}
