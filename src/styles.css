@@ -373,3 +373,20 @@ body{min-height:100vh;perspective:1800px;background-attachment:fixed}
 @media(max-width:760px){.gc-real-moments{grid-template-columns:1fr;margin:46px 0;padding:22px}.gc-real-moments-copy p{max-width:unset}.gc-real-moments-grid{min-height:290px}.gc-photo-credit{grid-column:1}.gc-cinema-photo-strip{height:clamp(104px,27vw,155px);gap:7px}.gc-cinema-photo-strip figure{border-radius:10px}.gc-cinema-photo-strip figcaption{left:8px;bottom:8px;font-size:7px}}
 @media(max-width:420px){.gc-real-moments-grid{gap:8px;min-height:245px}.gc-moment{min-height:115px}.gc-real-moments{padding:17px}.gc-cinema-photo-strip{margin:18px auto 12px}}
 @media(prefers-reduced-motion:reduce){.gc-moment img{transition:none}}
+
+
+/* Homepage hero: replace geometric demo with an authentic, high-impact photograph. */
+.gc-home-photo{position:absolute;z-index:1;right:0;top:54px;width:min(46%,560px);height:360px;overflow:hidden;border:1px solid #ffffff24;border-radius:24px;background:#171321;box-shadow:0 28px 80px #08061166;isolation:isolate}
+.gc-home-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 48%;transform:scale(1.015);transition:transform 900ms cubic-bezier(.2,.8,.2,1)}
+.gc-home-photo:hover img{transform:scale(1.07)}
+.gc-home-photo-shade{position:absolute;inset:0;background:linear-gradient(180deg,#09071308 28%,#09071325 53%,#090713d9 100%),linear-gradient(90deg,#1713211a,transparent 55%);pointer-events:none}
+.gc-home-photo-caption{position:absolute;left:clamp(18px,2.3vw,30px);right:24px;bottom:25px;display:flex;flex-direction:column;gap:7px;color:#fff;text-shadow:0 2px 18px #0009}
+.gc-home-photo-caption span{font:10px 'DM Mono',monospace;letter-spacing:2px;color:#f5d7a6}
+.gc-home-photo-caption strong{font:700 clamp(30px,4vw,48px)/.98 Outfit,sans-serif;letter-spacing:-.055em}
+.gc-home-photo-caption small{font-size:12px;color:#ffffffdf}
+.gc-home-photo-stamp{position:absolute;top:19px;right:19px;padding:11px 13px;border:1px solid #ffffffa6;border-radius:12px;background:#17132155;backdrop-filter:blur(12px);color:#fff;font:9px/1.5 'DM Mono',monospace;letter-spacing:1.2px}
+.gc-home-photo-stamp b{color:#f6c477;font-size:14px;margin-left:4px}
+@media(min-width:1500px){.gc-home-photo{width:48%;height:420px;top:56px}}
+@media(max-width:850px){.gc-home-photo{right:0;width:47%;height:300px;top:85px;opacity:.98}}
+@media(max-width:560px){.gc-home-photo{position:relative;right:auto;top:auto;width:100%;height:clamp(245px,72vw,340px);margin:28px 0 0;border-radius:19px}.gc-home-photo-caption strong{font-size:36px}}
+@media(prefers-reduced-motion:reduce){.gc-home-photo img{transition:none}}
