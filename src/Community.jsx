@@ -29,7 +29,22 @@ function GuestForum({onBack}){
   setBusy(false);if(error){setNotice(error.message);return}setReplyDrafts(v=>({...v,[postId]:''}));await load();
  }
  return <section className="gc-community">
-  <div className="gc-community-head"><button className="back" onClick={onBack}><ArrowLeft size={16}/> Back to games</button><div><div className="eyebrow">GOOD COMPANY COMMUNITY</div><h2>Come on in. <em>No account needed.</em></h2><p className="muted">Read the conversation, share a thought and reply as a guest. No email, password or registration.</p></div></div>
+  <div className="gc-community-head"><button className="back" onClick={onBack}><ArrowLeft size={16}/> Back to games</button></div>
+  <section className="gc-guest-cinema" aria-labelledby="gc-guest-cinema-title">
+   <div className="gc-guest-cinema-grain" aria-hidden="true"/>
+   <div className="gc-guest-cinema-orbit gc-guest-cinema-orbit-a" aria-hidden="true"/>
+   <div className="gc-guest-cinema-orbit gc-guest-cinema-orbit-b" aria-hidden="true"/>
+   <div className="gc-guest-cinema-glow" aria-hidden="true"/>
+   <div className="gc-guest-cinema-content">
+    <div className="gc-guest-cinema-kicker"><span/> THE GOOD COMPANY LOUNGE</div>
+    <div className="gc-guest-cinema-mark" aria-hidden="true">g<span>.</span></div>
+    <h2 id="gc-guest-cinema-title">GOOD VIBES.<br/><em>GREAT CONVERSATIONS.</em></h2>
+    <p className="gc-guest-cinema-line">Your move. <strong>Make it a good one.</strong></p>
+    <div className="gc-guest-cinema-tags"><span>DROP A THOUGHT</span><i>✦</i><span>SHARE A LAUGH</span><i>✦</i><span>MEET YOUR PEOPLE</span></div>
+    <button type="button" className="gc-guest-cinema-cta" onClick={()=>{const field=document.getElementById('gc-guest-title');field?.scrollIntoView({behavior:'smooth',block:'center'});field?.focus({preventScroll:true})}}>JOIN THE CONVERSATION <MessageCircle size={17}/></button>
+    <p className="gc-guest-cinema-note">No sign-up. No awkward introductions. Just good company.</p>
+   </div>
+  </section>
   <div className="gc-forum-compose panel"><h3>Start a conversation</h3><form onSubmit={publish}><label htmlFor="gc-guest-title">Post title</label><input id="gc-guest-title" value={title} onChange={e=>setTitle(e.target.value)} maxLength={140} minLength={3} required placeholder="What would you like to talk about?"/><label htmlFor="gc-guest-body">Your message</label><textarea id="gc-guest-body" value={body} onChange={e=>setBody(e.target.value)} maxLength={8000} required rows={4} placeholder="Share your thoughts with the community…"/><button className="primary" disabled={busy}>{busy?'Posting…':'Publish as guest'}</button></form></div>
   {notice&&<p className="notice" role="status">{notice}</p>}
   <div className="gc-forum-list"><div className="section-head"><h3>Community conversations</h3><button className="back" onClick={load}><RefreshCw size={14}/> Refresh</button></div>
